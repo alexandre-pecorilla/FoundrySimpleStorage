@@ -11,7 +11,7 @@ It will prompt you for the private key and then a password to encrypt it. The ke
 2. Deploy using the keystore:
 
 ```bash
-forge script script/DeploySimpleStorage.s.sol \
+forge script script/DeploySimpleStorage.s.sol:DeploySimpleStorage \
   --rpc-url http://127.0.0.1:8545 \
   --keystore ~/.foundry/keystores/myDeployerKey \
   --password "yourpassword" \
@@ -32,7 +32,7 @@ A few notes:
 The `--account` flag is a shorthand that looks up the keystore by name so you don't need the full path:
 
 ```bash
-forge script script/DeploySimpleStorage.s.sol \
+forge script script/DeploySimpleStorage.s.sol:DeploySimpleStorage \
   --rpc-url http://127.0.0.1:8545 \
   --account myDeployerKey \
   --broadcast
