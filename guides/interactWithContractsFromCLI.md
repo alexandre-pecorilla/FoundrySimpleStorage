@@ -1,3 +1,5 @@
+# Interact with contracts from the CLI
+
 1. Send a transaction
 
 Here we're calling the store function from SimpleStorage and passing 777 as argument.
