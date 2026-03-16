@@ -1,0 +1,5 @@
+# Update forge
+
+```bash
+foundryup
+```
